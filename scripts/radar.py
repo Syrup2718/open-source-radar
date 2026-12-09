@@ -1530,6 +1530,11 @@ def _short_title(title: str) -> str:
     return cut.rstrip(" ,;:-(") + "…"
 
 
+def repo_link(name: str) -> str:
+    """Escaped link to a repository on GitHub, the same markup on every page."""
+    return f'<a href="https://github.com/{html.escape(name, quote=True)}">{html.escape(name)}</a>'
+
+
 def _title_html(title: str) -> str:
     """Escape an issue title and show `backtick` spans as <code>, the way GitHub renders them."""
     parts = html.escape(title).split("`")
@@ -1612,8 +1617,7 @@ def _write_beginner_page(
             else ""
         )
         + f">{_title_html(_short_title(issue['title']))}</a> "
-        f'<span class="muted"><a href="https://github.com/{html.escape(issue["repo"], quote=True)}">'
-        f"{html.escape(issue['repo'])}</a>, "
+        f'<span class="muted">{repo_link(issue["repo"])}, '
         + (f"{format_stars(stars[issue['repo']])} stars, " if stars and issue["repo"] in stars else "")
         + "opened "
         f'<time datetime="{issue["created"]}">{_age_words(issue["created"], generated.date())}</time>, '
@@ -1878,8 +1882,7 @@ def render_beginner_hub(
         page += [section_heading("new", "New this week"), "    <ul>"]
         page += [
             f'      <li><a href="{html.escape(i["url"], quote=True)}">{_title_html(_short_title(i["title"]))}</a> '
-            f'<span class="muted"><a href="https://github.com/{html.escape(i["repo"], quote=True)}">'
-            f"{html.escape(i['repo'])}</a>, opened {i['created']}</span></li>"
+            f'<span class="muted">{repo_link(i["repo"])}, opened {i["created"]}</span></li>'
             for i in fresh
         ]
         page += ["    </ul>"]
@@ -2054,7 +2057,7 @@ def render_stats_page(repositories: dict[str, Any], issues: list[dict[str, Any]]
             "      <tr><th>Project</th><th>Merged</th><th>Median time to merge</th><th>Free beginner issues</th></tr>",
         ]
         for name, count, ext in welcoming:
-            link = f'<a href="https://github.com/{html.escape(name, quote=True)}">{html.escape(name)}</a>'
+            link = repo_link(name)
             page.append(
                 f"      <tr><td>{link}</td>"
                 + cell(f"{round(100 * ext['merge_rate'])}% of {ext['created_in_window']}")
@@ -2287,9 +2290,8 @@ def render_stats_archive() -> dict[str, str]:
                 "      <tr><th>Project</th><th>Merged</th><th>Free beginner issues</th></tr>",
             ]
             for row in snap["welcoming_projects"]:
-                repo = html.escape(row["repo"], quote=True)
                 page.append(
-                    f'      <tr><td><a href="https://github.com/{repo}">{repo}</a></td>'
+                    f"      <tr><td>{repo_link(row['repo'])}</td>"
                     + cell(f"{round(100 * row['merge_rate'])}% of {row['external_prs']}")
                     + cell(row["free_beginner_issues"])
                     + "</tr>"

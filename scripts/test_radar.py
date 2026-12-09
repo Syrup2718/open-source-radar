@@ -3615,6 +3615,27 @@ class BeginnerHubTests(unittest.TestCase):
         self.assertIn('Updated <time datetime="2026-11-08T10:00:00Z">2026-11-08 10:00 UTC</time>.</p>', hub)
         self.assertIn('<a href="https://github.com/a/b">a/b</a>, opened', hub)
 
+    def test_new_this_week_repo_link_is_escaped(self):
+        repo = 'a/"b<x>'
+        repositories = {repo: {"language": "Go", "buckets": []}}
+        issues = [
+            {
+                "repo": repo,
+                "level": "beginner",
+                "created": "2026-11-07",
+                "title": "Fresh",
+                "url": "https://github.com/a/b/issues/1",
+            }
+        ]
+        with tempfile.TemporaryDirectory() as tmp, patch.object(radar, "ROOT", Path(tmp)):
+            radar.render_beginner_hub({"go": "Go"}, {}, repositories, issues, "2026-11-08T10:00:00Z")
+            hub = (Path(tmp) / "site" / "beginner" / "index.html").read_text(encoding="utf-8")
+        self.assertIn('<a href="https://github.com/a/&quot;b&lt;x&gt;">a/&quot;b&lt;x&gt;</a>, opened', hub)
+        self.assertNotIn("<x>", hub)
+
+    def test_repo_link_matches_across_pages(self):
+        self.assertEqual(radar.repo_link("a/b"), '<a href="https://github.com/a/b">a/b</a>')
+
     def test_new_this_week_caps_issues_per_repo(self):
         repositories = {"a/b": {"language": "Go", "buckets": []}, "c/d": {"language": "Go", "buckets": []}}
         issues = [
