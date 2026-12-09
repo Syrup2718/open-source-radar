@@ -1879,7 +1879,7 @@ def render_beginner_hub(
         page += [
             f'      <li><a href="{html.escape(i["url"], quote=True)}">{_title_html(_short_title(i["title"]))}</a> '
             f'<span class="muted"><a href="https://github.com/{html.escape(i["repo"], quote=True)}">'
-            f'{html.escape(i["repo"])}</a>, opened {i["created"]}</span></li>'
+            f"{html.escape(i['repo'])}</a>, opened {i['created']}</span></li>"
             for i in fresh
         ]
         page += ["    </ul>"]
