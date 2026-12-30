@@ -8,7 +8,7 @@
 | --- | --- |
 | 1 | [为什么要参与开源贡献，以及什么才算贡献](01-why-contribute.md) |
 | 2 | [配置你的开发工具](02-setup.md) |
-| 3 | [选择一个项目](../03-choose-a-project.md) |
+| 3 | [选择一个项目](03-choose-a-project.md) |
 | 4 | [找到一个你能完成的 issue](../04-find-an-issue.md)（英文） |
 | 5 | [一步步提交你的第一个 Pull Request](../05-first-pull-request.md)（英文） |
 | 6 | [开始之前要检查的规则](../06-rules-before-you-start.md)（英文） |
