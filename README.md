@@ -5,9 +5,9 @@
 **Beginner issues you can still pick up, checked twice a day.**
 
 <!-- RADAR:SCOPE:START -->
-<a href="https://radar.tanbirramim.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="site/scope-dark.svg"><img src="site/scope.svg" width="880" alt="The Radar scope: one dot for each of the 2,414 free beginner issues in 871 projects, grouped by language and placed by age. Checked 30 Dec 2026, 13:47 UTC."></picture></a>
+<a href="https://radar.tanbirramim.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="site/scope-dark.svg"><img src="site/scope.svg" width="880" alt="The Radar scope: one dot for each of the 2,655 free beginner issues in 1,089 projects, grouped by language and placed by age. Checked 30 Dec 2026, 23:51 UTC."></picture></a>
 
-**2,414** free beginner issues in **871** projects · checked 30 Dec 2026, 13:47 UTC
+**2,655** free beginner issues in **1,089** projects · checked 30 Dec 2026, 23:51 UTC
 <!-- RADAR:SCOPE:END -->
 
 [**Find an issue**](https://radar.tanbirramim.com/issues/?level=beginner&sort=best) · [**Events**](https://radar.tanbirramim.com/events/) · [**Programs**](https://radar.tanbirramim.com/programs/) · [**For maintainers**](https://radar.tanbirramim.com/badge/)
@@ -45,11 +45,11 @@ Every issue on Radar is open, has nobody assigned and no linked pull request, an
 ## Right now on the radar
 
 <!-- RADAR:STATS:START -->
-**2,414** free beginner issues in **871** projects. Counting help wanted too, **6,095** open, unclaimed issues in **1,742** projects. Checked 30 Dec 2026, 13:47 UTC.
+**2,655** free beginner issues in **1,089** projects. Counting help wanted too, **6,623** open, unclaimed issues in **2,215** projects. Checked 30 Dec 2026, 23:51 UTC.
 
-**All open issues by language (beginner and help wanted):** [Python](issues/by-language/python.md) (840) · [C++](issues/by-language/cpp.md) (725) · [TypeScript](issues/by-language/typescript.md) (689) · [Rust](issues/by-language/rust.md) (689) · [Go](issues/by-language/go.md) (654) · [JavaScript](issues/by-language/javascript.md) (419) · [Java](issues/by-language/java.md) (407) · [C](issues/by-language/c.md) (306) · [C#](issues/by-language/csharp.md) (296) · [Kotlin](issues/by-language/kotlin.md) (190) · [PHP](issues/by-language/php.md) (162) · [Swift](issues/by-language/swift.md) (97) · [all languages](issues/README.md#by-language)
+**All open issues by language (beginner and help wanted):** [Python](issues/by-language/python.md) (909) · [C++](issues/by-language/cpp.md) (767) · [TypeScript](issues/by-language/typescript.md) (746) · [Rust](issues/by-language/rust.md) (739) · [Go](issues/by-language/go.md) (670) · [JavaScript](issues/by-language/javascript.md) (446) · [Java](issues/by-language/java.md) (446) · [C](issues/by-language/c.md) (335) · [C#](issues/by-language/csharp.md) (323) · [Kotlin](issues/by-language/kotlin.md) (219) · [PHP](issues/by-language/php.md) (179) · [Swift](issues/by-language/swift.md) (119) · [all languages](issues/README.md#by-language)
 
-**By topic:** [Mobile and desktop apps](issues/by-topic/mobile.md) (909) · [AI and machine learning](issues/by-topic/ai-ml.md) (868) · [Cloud, DevOps and infrastructure](issues/by-topic/cloud-devops.md) (839) · [Developer tools](issues/by-topic/devtools.md) (742) · [Web development](issues/by-topic/web.md) (468) · [Data and databases](issues/by-topic/data.md) (431) · [Security and privacy](issues/by-topic/security.md) (405) · [Games and graphics](issues/by-topic/games-graphics.md) (354) · [Systems and embedded](issues/by-topic/systems.md) (278) · [Science and research](issues/by-topic/science.md) (201) · [Documentation and education](issues/by-topic/docs-education.md) (127) · [Finance and Web3](issues/by-topic/finance-web3.md) (85) · [Robotics](issues/by-topic/robotics.md) (50) · [Accessibility](issues/by-topic/accessibility.md) (22)
+**By topic:** [Mobile and desktop apps](issues/by-topic/mobile.md) (990) · [AI and machine learning](issues/by-topic/ai-ml.md) (903) · [Cloud, DevOps and infrastructure](issues/by-topic/cloud-devops.md) (883) · [Developer tools](issues/by-topic/devtools.md) (796) · [Web development](issues/by-topic/web.md) (540) · [Data and databases](issues/by-topic/data.md) (456) · [Security and privacy](issues/by-topic/security.md) (438) · [Games and graphics](issues/by-topic/games-graphics.md) (374) · [Systems and embedded](issues/by-topic/systems.md) (286) · [Science and research](issues/by-topic/science.md) (207) · [Documentation and education](issues/by-topic/docs-education.md) (133) · [Finance and Web3](issues/by-topic/finance-web3.md) (92) · [Robotics](issues/by-topic/robotics.md) (53) · [Accessibility](issues/by-topic/accessibility.md) (26)
 <!-- RADAR:STATS:END -->
 
 ## Using the website
