@@ -84,4 +84,4 @@ gh auth setup-git      # 让 git push 通过 HTTPS 时复用这次登录
 - [ ] `gh auth status`（或 `ssh -T git@github.com`）显示身份验证正常。
 - [ ] 我的编辑器会在保存时自动格式化。
 
-下一步：[选择一个项目](../03-choose-a-project.md)（英文）
+下一步：[选择一个项目](03-choose-a-project.md)
