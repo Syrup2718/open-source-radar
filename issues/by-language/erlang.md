@@ -1,10 +1,10 @@
 # Erlang issues
 
-**11** open issues (0 labeled for beginners) across **1** active Erlang projects.
+**10** open issues (0 labeled for beginners) across **1** active Erlang projects.
 
 [Erlang quickstart](../../languages/erlang.md) · [RSS feed](https://radar.tanbirramim.com/feeds/erlang.xml)
 
-> Updated automatically on **2026-12-29 23:49 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-30 13:47 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -22,4 +22,3 @@
 | [asn1: APER adds content alignment after a zero constrained length](https://github.com/erlang/otp/issues/11854) | [erlang/otp](https://github.com/erlang/otp) | 12.3k | 🟡 help wanted | 2026-10-19 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
 | [asn1: BER decoding accepts empty and redundant INTEGER and ENUMERATED contents](https://github.com/erlang/otp/issues/11850) | [erlang/otp](https://github.com/erlang/otp) | 12.3k | 🟡 help wanted | 2026-10-19 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
 | [asn1: a REAL component equal to its DEFAULT is always encoded](https://github.com/erlang/otp/issues/11887) | [erlang/otp](https://github.com/erlang/otp) | 12.3k | 🟡 help wanted | 2026-10-19 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
-| [asn1: PER encodes a DEFAULT extension addition whose value equals the default](https://github.com/erlang/otp/issues/11886) | [erlang/otp](https://github.com/erlang/otp) | 12.3k | 🟡 help wanted | 2026-10-19 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |

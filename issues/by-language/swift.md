@@ -1,10 +1,10 @@
 # Swift issues
 
-**102** open issues (43 labeled for beginners) across **39** active Swift projects.
+**97** open issues (41 labeled for beginners) across **39** active Swift projects.
 
 [Swift quickstart](../../languages/swift.md) · [RSS feed](https://radar.tanbirramim.com/feeds/swift.xml)
 
-> Updated automatically on **2026-12-29 23:49 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-30 13:47 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,16 +12,12 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [\[tvOS\] Remember sort/filters on the top-level Movies and Shows sections](https://github.com/jellyfin/Swiftfin/issues/2544) | [jellyfin/Swiftfin](https://github.com/jellyfin/Swiftfin) | 4.4k | 🟢 beginner | 2026-12-29 |  |
-| [More labels on poster subtitle](https://github.com/jellyfin/Swiftfin/issues/2542) | [jellyfin/Swiftfin](https://github.com/jellyfin/Swiftfin) | 4.4k | 🟢 beginner | 2026-12-29 |  |
 | [Subtitle of preferred language is displayed even when no subtitle is selected](https://github.com/jellyfin/Swiftfin/issues/2510) 💬 1 | [jellyfin/Swiftfin](https://github.com/jellyfin/Swiftfin) | 4.4k | 🟢 beginner | 2026-12-29 |  |
-| [LoomUI: modals, drawers and popovers](https://github.com/TelegramMessenger/Loom/issues/6239) 💬 18 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | 291 | 🟡 help wanted | 2026-12-29 | [📘 guide](https://github.com/TelegramMessenger/Loom/blob/HEAD/CONTRIBUTING.md) |
 | [Android: the GPU of a phone draws only what changed, with as few passes as possible](https://github.com/TelegramMessenger/Loom/issues/3890) 💬 3 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | 291 | 🟡 help wanted | 2026-12-29 | [📘 guide](https://github.com/TelegramMessenger/Loom/blob/HEAD/CONTRIBUTING.md) |
 | [Rust, urgent: scrolling, above all the frame in which a new row comes in](https://github.com/TelegramMessenger/Loom/issues/4312) 💬 47 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | 291 | 🟡 help wanted | 2026-12-29 | [📘 guide](https://github.com/TelegramMessenger/Loom/blob/HEAD/CONTRIBUTING.md) |
 | [Android: compiled shaders are kept between starts](https://github.com/TelegramMessenger/Loom/issues/3892) 💬 3 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | 291 | 🟡 help wanted | 2026-12-29 | [📘 guide](https://github.com/TelegramMessenger/Loom/blob/HEAD/CONTRIBUTING.md) |
 | [\[Bug\] EasyDict 2.30.0 首次授予 Chrome 自动化权限时超时，权限开关自动关闭](https://github.com/tisfeng/Easydict/issues/1504) 💬 6 | [tisfeng/Easydict](https://github.com/tisfeng/Easydict) | 15.8k | 🟢 beginner | 2026-12-28 | [📘 guide](https://github.com/tisfeng/Easydict/blob/HEAD/CONTRIBUTING.md) |
 | [Rust, urgent: 445 pages on Linux and Windows don't look like in Swift yet](https://github.com/TelegramMessenger/Loom/issues/5437) 💬 36 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | 291 | 🟡 help wanted | 2026-12-28 | [📘 guide](https://github.com/TelegramMessenger/Loom/blob/HEAD/CONTRIBUTING.md) |
-| [Android: blur and glass that a phone can afford, with the same look](https://github.com/TelegramMessenger/Loom/issues/3891) 💬 6 | [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) | 291 | 🟡 help wanted | 2026-12-28 | [📘 guide](https://github.com/TelegramMessenger/Loom/blob/HEAD/CONTRIBUTING.md) |
 | [Shell integration polls gh pr view every 45s even for branches with no PR, draining the GitHub GraphQL rate l…](https://github.com/manaflow-ai/cmux/issues/9843) 💬 4 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29.3k | 🟡 help wanted | 2026-12-27 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manaflow-ai/cmux/blob/HEAD/CONTRIBUTING.md) |
 | [RTR-520 schematic file needed](https://github.com/ob-f/OpenBot/issues/576) | [ob-f/OpenBot](https://github.com/ob-f/OpenBot) | 4k | 🟡 help wanted | 2026-12-27 | [📘 guide](https://github.com/ob-f/OpenBot/blob/HEAD/CONTRIBUTING.md) |
 | [Add support for Embedded Swift](https://github.com/swiftlang/swift-testing/issues/977) 💬 12 | [swiftlang/swift-testing](https://github.com/swiftlang/swift-testing) | 2.2k | 🟡 help wanted | 2026-12-26 | [📘 guide](https://github.com/swiftlang/swift-testing/blob/HEAD/CONTRIBUTING.md) |
@@ -59,7 +55,7 @@
 | [AEXMLElement.value is empty string when running on Ubuntu](https://github.com/tadija/AEXML/issues/138) 💬 1 | [tadija/AEXML](https://github.com/tadija/AEXML) | 1k | 🟡 help wanted | 2026-11-18 |  |
 | [Cold-launch first window opens in $HOME, ignoring working-directory config (later New Window actions work fin…](https://github.com/manaflow-ai/cmux/issues/14962) 💬 4 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29.3k | 🟡 help wanted | 2026-11-15 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manaflow-ai/cmux/blob/HEAD/CONTRIBUTING.md) |
 | [Suggestion: display disk and size attributes with appropriate byte size units](https://github.com/openai/tart/issues/820) 💬 2 | [openai/tart](https://github.com/openai/tart) | 8.5k | 🟢 beginner | 2026-11-13 | [📘 guide](https://github.com/openai/tart/blob/HEAD/CONTRIBUTING.md) |
-| [🐝 Feature request: add a icon for unmaintained apps and/or move them to a seperate list](https://github.com/jaywcjlove/awesome-mac/issues/1584) 💬 4 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | 122k | 🟡 help wanted | 2026-11-07 | 📄 AI policy · [📘 guide](https://github.com/jaywcjlove/awesome-mac/blob/HEAD/docs/CONTRIBUTING.md) |
+| [🐝 Feature request: add a icon for unmaintained apps and/or move them to a seperate list](https://github.com/jaywcjlove/awesome-mac/issues/1584) 💬 4 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | 122.1k | 🟡 help wanted | 2026-11-07 | 📄 AI policy · [📘 guide](https://github.com/jaywcjlove/awesome-mac/blob/HEAD/docs/CONTRIBUTING.md) |
 | [Feature request- how the player will look in the lockscreen](https://github.com/TortugaPower/BookPlayer/issues/864) 💬 7 | [TortugaPower/BookPlayer](https://github.com/TortugaPower/BookPlayer) | 2.3k | 🟢 beginner | 2026-11-06 | [📘 guide](https://github.com/TortugaPower/BookPlayer/blob/HEAD/CONTRIBUTING.md) |
 | [Workspaces and terminals have no creation time: the daemon never records one, so the sidebar cannot show an a…](https://github.com/manaflow-ai/cmux/issues/15855) 💬 2 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29.3k | 🟡 help wanted | 2026-11-04 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manaflow-ai/cmux/blob/HEAD/CONTRIBUTING.md) |
 | [Mobile agent chat: define and extend discovery and transcript fallback coverage beyond Claude/Codex](https://github.com/manaflow-ai/cmux/issues/15663) 💬 4 | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29.3k | 🟡 help wanted | 2026-11-04 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manaflow-ai/cmux/blob/HEAD/CONTRIBUTING.md) |
@@ -113,4 +109,3 @@
 | [Resource-cleanup audit: release sensors/network/compute on every completion path](https://github.com/rayl15/OpenVision/issues/38) | [rayl15/OpenVision](https://github.com/rayl15/OpenVision) | 293 | 🟢 beginner | 2026-07-15 | [📘 guide](https://github.com/rayl15/OpenVision/blob/HEAD/CONTRIBUTING.md) |
 | [colors are not the correct ones](https://github.com/sw33tLie/macshot/issues/105) 💬 63 | [sw33tLie/macshot](https://github.com/sw33tLie/macshot) | 4.8k | 🟡 help wanted | 2026-07-10 | [📘 guide](https://github.com/sw33tLie/macshot/blob/HEAD/CONTRIBUTING.md) |
 | [Feature Request: Focus space shortcut](https://github.com/ianyh/Amethyst/issues/911) 💬 10 | [ianyh/Amethyst](https://github.com/ianyh/Amethyst) | 16.4k | 🟢 beginner | 2026-07-08 |  |
-| ["Go to space X"](https://github.com/ianyh/Amethyst/issues/1318) 💬 4 | [ianyh/Amethyst](https://github.com/ianyh/Amethyst) | 16.4k | 🟡 help wanted | 2026-07-03 |  |

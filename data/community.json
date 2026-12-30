@@ -1,7 +1,7 @@
 {
  "about": "People with commits on Radar's default branch, from the GitHub API. 'photo' lists accounts whose avatar is a photo of a person (checked by eye), so the home page crowd shows real faces; everyone appears in the full wall.",
  "source": "https://api.github.com/repos/TanbirRamim/open-source-radar/contributors",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "owner": "TanbirRamim",
  "repo": "https://github.com/TanbirRamim/open-source-radar",
  "photo": [
@@ -117,14 +117,14 @@
    "avatar": "https://avatars.githubusercontent.com/u/134282951?v=4"
   },
   {
+   "login": "badrisatyam1-ctrl",
+   "contributions": 6,
+   "avatar": "https://avatars.githubusercontent.com/u/240858953?v=4"
+  },
+  {
    "login": "haitsoumen007",
    "contributions": 6,
    "avatar": "https://avatars.githubusercontent.com/u/328813904?v=4"
-  },
-  {
-   "login": "badrisatyam1-ctrl",
-   "contributions": 5,
-   "avatar": "https://avatars.githubusercontent.com/u/240858953?v=4"
   },
   {
    "login": "xingyueweiwei",
@@ -150,6 +150,11 @@
    "login": "Matuto-7",
    "contributions": 4,
    "avatar": "https://avatars.githubusercontent.com/u/220632524?v=4"
+  },
+  {
+   "login": "Murtuza-Chawala",
+   "contributions": 4,
+   "avatar": "https://avatars.githubusercontent.com/u/53729366?v=4"
   },
   {
    "login": "rrtka",
@@ -187,11 +192,6 @@
    "avatar": "https://avatars.githubusercontent.com/u/204744435?v=4"
   },
   {
-   "login": "Murtuza-Chawala",
-   "contributions": 3,
-   "avatar": "https://avatars.githubusercontent.com/u/53729366?v=4"
-  },
-  {
    "login": "og-response",
    "contributions": 3,
    "avatar": "https://avatars.githubusercontent.com/u/301901286?v=4"
@@ -205,6 +205,11 @@
    "login": "Pratham2511",
    "contributions": 3,
    "avatar": "https://avatars.githubusercontent.com/u/145864145?v=4"
+  },
+  {
+   "login": "Syrup2718",
+   "contributions": 3,
+   "avatar": "https://avatars.githubusercontent.com/u/112713331?v=4"
   },
   {
    "login": "08abhinav",
@@ -377,11 +382,6 @@
    "avatar": "https://avatars.githubusercontent.com/u/178291874?v=4"
   },
   {
-   "login": "Syrup2718",
-   "contributions": 2,
-   "avatar": "https://avatars.githubusercontent.com/u/112713331?v=4"
-  },
-  {
    "login": "techkayacodes",
    "contributions": 2,
    "avatar": "https://avatars.githubusercontent.com/u/74741855?v=4"
@@ -390,6 +390,11 @@
    "login": "TejasDharmale",
    "contributions": 2,
    "avatar": "https://avatars.githubusercontent.com/u/97274893?v=4"
+  },
+  {
+   "login": "TRevanth29",
+   "contributions": 2,
+   "avatar": "https://avatars.githubusercontent.com/u/266082850?v=4"
   },
   {
    "login": "yyashikasharmaa",
@@ -862,6 +867,11 @@
    "avatar": "https://avatars.githubusercontent.com/u/324413081?v=4"
   },
   {
+   "login": "Rajjoshi77",
+   "contributions": 1,
+   "avatar": "https://avatars.githubusercontent.com/u/110289049?v=4"
+  },
+  {
    "login": "raveniqe",
    "contributions": 1,
    "avatar": "https://avatars.githubusercontent.com/u/32569625?v=4"
@@ -982,11 +992,6 @@
    "avatar": "https://avatars.githubusercontent.com/u/242595290?v=4"
   },
   {
-   "login": "TRevanth29",
-   "contributions": 1,
-   "avatar": "https://avatars.githubusercontent.com/u/266082850?v=4"
-  },
-  {
    "login": "TrivCodez",
    "contributions": 1,
    "avatar": "https://avatars.githubusercontent.com/u/144015880?v=4"
@@ -1059,29 +1064,59 @@
  ],
  "stats": {
   "source": "GitHub API, merged pull requests on TanbirRamim/open-source-radar; outside = author is not the owner or a bot",
-  "as_of": "2026-12-29",
-  "outside_contributors": 197,
-  "outside_merged_prs": 362,
+  "as_of": "2026-12-30",
+  "outside_contributors": 198,
+  "outside_merged_prs": 367,
   "median_merge_minutes": 56,
-  "p75_merge_hours": 3.8,
-  "p90_merge_hours": 16.0,
-  "share_merged_within_24h": 0.939,
+  "p75_merge_hours": 3.7,
+  "p90_merge_hours": 15.8,
+  "share_merged_within_24h": 0.94,
   "first_merge": "2026-09-15",
-  "last_merge": "2026-12-29",
+  "last_merge": "2026-12-30",
   "outside_merged_prs_per_month": {
    "2026-09": 6,
    "2026-10": 106,
    "2026-11": 57,
-   "2026-12": 193
+   "2026-12": 198
   },
   "new_outside_contributors_per_month": {
    "2026-09": 6,
    "2026-10": 76,
    "2026-11": 32,
-   "2026-12": 83
+   "2026-12": 84
   }
  },
  "recent_merged": [
+  {
+   "number": 1105,
+   "title": "feat: flag projects with returning contributors",
+   "login": "badrisatyam1-ctrl",
+   "merged_at": "2026-12-30T09:38:52Z"
+  },
+  {
+   "number": 1104,
+   "title": "Add returning outside contributors ranking to project stats",
+   "login": "Murtuza-Chawala",
+   "merged_at": "2026-12-30T08:40:03Z"
+  },
+  {
+   "number": 1103,
+   "title": "Add Serbian translation of chapter 8",
+   "login": "Rajjoshi77",
+   "merged_at": "2026-12-30T07:31:47Z"
+  },
+  {
+   "number": 1102,
+   "title": "feat: infer optional issue size hints from labels",
+   "login": "TRevanth29",
+   "merged_at": "2026-12-30T07:25:45Z"
+  },
+  {
+   "number": 1101,
+   "title": "docs: translate guide chapter 3 into Simplified Chinese",
+   "login": "Syrup2718",
+   "merged_at": "2026-12-30T03:48:08Z"
+  },
   {
    "number": 1094,
    "title": "Render beginner pages for non-code kinds",
@@ -1291,36 +1326,6 @@
    "title": "Add Orchez link to site footer",
    "login": "eshwarigs",
    "merged_at": "2026-12-22T22:19:05Z"
-  },
-  {
-   "number": 991,
-   "title": "docs(pl): translate chapter 8 (reviews) to Polish",
-   "login": "olaf6630",
-   "merged_at": "2026-12-22T22:15:13Z"
-  },
-  {
-   "number": 989,
-   "title": "docs: explain welcomeness score in README and FAQ (#988)",
-   "login": "Poda204",
-   "merged_at": "2026-12-21T20:47:18Z"
-  },
-  {
-   "number": 983,
-   "title": "docs(guide): translate chapter 10 into Arabic",
-   "login": "cxi09l",
-   "merged_at": "2026-12-21T19:49:06Z"
-  },
-  {
-   "number": 984,
-   "title": "ci: run all website Node tests",
-   "login": "cxi09l",
-   "merged_at": "2026-12-21T19:47:28Z"
-  },
-  {
-   "number": 981,
-   "title": "feat: add Track this button and status controls on issue cards",
-   "login": "akshayjais2007-ops",
-   "merged_at": "2026-12-21T09:43:02Z"
   }
  ],
  "good_first_issues": [
@@ -1332,24 +1337,6 @@
    ],
    "claimed": false,
    "created_at": "2026-12-29T23:06:04Z"
-  },
-  {
-   "number": 1095,
-   "title": "Translate chapter 3 (choose a project) to Chinese",
-   "labels": [
-    "translation"
-   ],
-   "claimed": false,
-   "created_at": "2026-12-29T15:37:56Z"
-  },
-  {
-   "number": 1082,
-   "title": "Translate chapter 8 (reviews) to Serbian",
-   "labels": [
-    "translation"
-   ],
-   "claimed": false,
-   "created_at": "2026-12-28T17:30:27Z"
   },
   {
    "number": 1081,

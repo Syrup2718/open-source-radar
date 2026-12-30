@@ -1,10 +1,10 @@
 # Ruby issues
 
-**73** open issues (48 labeled for beginners) across **19** active Ruby projects.
+**72** open issues (48 labeled for beginners) across **19** active Ruby projects.
 
 [Ruby quickstart](../../languages/ruby.md) · [RSS feed](https://radar.tanbirramim.com/feeds/ruby.xml)
 
-> Updated automatically on **2026-12-29 23:49 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-30 13:47 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,10 +12,9 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [Add POORIA programming language support](https://github.com/github-linguist/linguist/issues/8453) | [github-linguist/linguist](https://github.com/github-linguist/linguist) | 13.9k | 🟢 beginner | 2026-12-29 | [📘 guide](https://github.com/github-linguist/linguist/blob/HEAD/CONTRIBUTING.md) |
+| [Add POORIA language support](https://github.com/github-linguist/linguist/issues/8456) | [github-linguist/linguist](https://github.com/github-linguist/linguist) | 13.9k | 🟢 beginner | 2026-12-30 | [📘 guide](https://github.com/github-linguist/linguist/blob/HEAD/CONTRIBUTING.md) |
 | [Upgrade rubocop-capybara to 3.x (#7256) and decide the future of .rubocop.yml](https://github.com/rubyforgood/casa/issues/7276) 💬 1 | [rubyforgood/casa](https://github.com/rubyforgood/casa) | 388 | 🟢 beginner | 2026-12-28 | [📘 guide](https://github.com/rubyforgood/casa/blob/HEAD/CONTRIBUTING.md) |
 | [Gollum docs not hosted by Gollum](https://github.com/gollum/gollum/issues/1599) 💬 21 | [gollum/gollum](https://github.com/gollum/gollum) | 14.4k | 🟡 help wanted | 2026-12-26 | [📘 guide](https://github.com/gollum/gollum/blob/HEAD/CONTRIBUTING.md) |
-| [Faraday Adapter Parallel Requests On Multiple Domains / Connections](https://github.com/lostisland/faraday/issues/805) 💬 6 | [lostisland/faraday](https://github.com/lostisland/faraday) | 6k | 🟡 help wanted | 2026-12-22 | 📄 AI policy · [📘 guide](https://github.com/lostisland/faraday/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Please revisit the comma separated header collapsing decision.](https://github.com/lostisland/faraday/issues/1120) 💬 6 | [lostisland/faraday](https://github.com/lostisland/faraday) | 6k | 🟡 help wanted | 2026-12-22 | 📄 AI policy · [📘 guide](https://github.com/lostisland/faraday/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Merge Received and Sent into a unified "Conversations"](https://github.com/lobsters/lobsters/issues/226) 💬 8 | [lobsters/lobsters](https://github.com/lobsters/lobsters) | 4.9k | 🟢 beginner | 2026-12-22 | ⚠️ AI restricted · [📘 guide](https://github.com/lobsters/lobsters/blob/HEAD/CONTRIBUTING.md) |
 | [FluentdQueueLength alert based on rate providing inadequate alarm](https://github.com/fluent/fluent-plugin-prometheus/issues/112) 💬 1 | [fluent/fluent-plugin-prometheus](https://github.com/fluent/fluent-plugin-prometheus) | 254 | 🟡 help wanted | 2026-12-21 |  |

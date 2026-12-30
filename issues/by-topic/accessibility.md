@@ -1,8 +1,8 @@
 # Accessibility issues
 
-**21** open issues (7 labeled for beginners) across **8** projects tagged with topics like `accessibility`, `a11y`, `wcag`, `aria`, `screen-reader`, `screenreader`.
+**22** open issues (7 labeled for beginners) across **9** projects tagged with topics like `accessibility`, `a11y`, `wcag`, `aria`, `screen-reader`, `screenreader`.
 
-> Updated automatically on **2026-12-29 23:49 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-30 13:47 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -17,6 +17,7 @@
 | [Deprecate & delete lou_hyphenate](https://github.com/liblouis/liblouis/issues/1396) 💬 1 | [liblouis/liblouis](https://github.com/liblouis/liblouis) | 365 | 🟡 help wanted | 2026-11-19 | 🤖 disclose AI use · [📘 guide](https://github.com/liblouis/liblouis/blob/HEAD/CONTRIBUTING.md) |
 | [\[Broken Website\] \[Google Workspace enterprise\] Google Meet chat breaks and has missing buttons](https://github.com/darkreader/darkreader/issues/15953) 💬 11 | [darkreader/darkreader](https://github.com/darkreader/darkreader) | 22.7k | 🟡 help wanted | 2026-11-02 | [📘 guide](https://github.com/darkreader/darkreader/blob/HEAD/CONTRIBUTING.md) |
 | [Selectable Collection keyboardDelegates](https://github.com/adobe/react-spectrum/issues/6839) 💬 1 | [adobe/react-spectrum](https://github.com/adobe/react-spectrum) | 16.2k | 🟡 help wanted | 2026-10-03 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/adobe/react-spectrum/blob/HEAD/CONTRIBUTING.md) |
+| [Add contextual notes to components, elements, and CSS properties](https://github.com/webstudio-is/webstudio/issues/1714) 💬 2 | [webstudio-is/webstudio](https://github.com/webstudio-is/webstudio) | 9.3k | 🟡 help wanted | 2026-10-02 |  |
 | [Preference-test generated themes to validate the lever matrix](https://github.com/ckryptickunal/OpenDesigner/issues/17) | [ckryptickunal/OpenDesigner](https://github.com/ckryptickunal/OpenDesigner) | 257 | 🟡 help wanted | 2026-09-23 | [📘 guide](https://github.com/ckryptickunal/OpenDesigner/blob/HEAD/CONTRIBUTING.md) |
 | [Add European and Japanese driving HMI rules to the car device class](https://github.com/ckryptickunal/OpenDesigner/issues/12) | [ckryptickunal/OpenDesigner](https://github.com/ckryptickunal/OpenDesigner) | 257 | 🟢 beginner | 2026-09-23 | [📘 guide](https://github.com/ckryptickunal/OpenDesigner/blob/HEAD/CONTRIBUTING.md) |
 | [Hands-on test: what does Figma's native DTCG export write?](https://github.com/ckryptickunal/OpenDesigner/issues/9) | [ckryptickunal/OpenDesigner](https://github.com/ckryptickunal/OpenDesigner) | 257 | 🟡 help wanted | 2026-09-23 | [📘 guide](https://github.com/ckryptickunal/OpenDesigner/blob/HEAD/CONTRIBUTING.md) |

@@ -1,10 +1,10 @@
 # HTML issues
 
-**60** open issues (19 labeled for beginners) across **21** active HTML projects.
+**62** open issues (19 labeled for beginners) across **22** active HTML projects.
 
 [HTML quickstart](../../languages/html-css.md) · [RSS feed](https://radar.tanbirramim.com/feeds/html.xml)
 
-> Updated automatically on **2026-12-29 23:49 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-30 13:47 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,9 +12,10 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [\[Initiative\]: Cloud Native Observability Personas](https://github.com/cncf/toc/issues/2037) 💬 28 | [cncf/toc](https://github.com/cncf/toc) | 1.9k | 🟡 help wanted | 2026-12-29 | [📘 guide](https://github.com/cncf/toc/blob/HEAD/CONTRIBUTING.md) |
+| [\[Initiative\]: Cloud Native Observability Personas](https://github.com/cncf/toc/issues/2037) 💬 30 | [cncf/toc](https://github.com/cncf/toc) | 1.9k | 🟡 help wanted | 2026-12-30 | [📘 guide](https://github.com/cncf/toc/blob/HEAD/CONTRIBUTING.md) |
 | [Test readyState in synthetic documents.](https://github.com/web-platform-tests/wpt/issues/1510) 💬 4 | [web-platform-tests/wpt](https://github.com/web-platform-tests/wpt) | 6.4k | 🟢 beginner | 2026-12-27 | [📘 guide](https://github.com/web-platform-tests/wpt/blob/HEAD/CONTRIBUTING.md) |
 | [\[Initiative\]: Scale and performance testing guidance](https://github.com/cncf/toc/issues/2233) 💬 18 | [cncf/toc](https://github.com/cncf/toc) | 1.9k | 🟡 help wanted | 2026-12-25 | [📘 guide](https://github.com/cncf/toc/blob/HEAD/CONTRIBUTING.md) |
+| [求支持微信小微](https://github.com/thisnick/agent-wechat/issues/1364) 💬 2 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | 5.7k | 🟡 help wanted | 2026-12-23 |  |
 | [NuGet plugin credential providers window is still visible](https://github.com/NuGet/Home/issues/8730) 💬 9 | [NuGet/Home](https://github.com/NuGet/Home) | 1.6k | 🟢 beginner | 2026-12-23 | [📘 guide](https://github.com/NuGet/Home/blob/HEAD/CONTRIBUTING.md) |
 | [\[Initiative\]: Cloud Native Business Continuity: whitepaper and best practices](https://github.com/cncf/toc/issues/1779) 💬 28 | [cncf/toc](https://github.com/cncf/toc) | 1.9k | 🟡 help wanted | 2026-12-21 | [📘 guide](https://github.com/cncf/toc/blob/HEAD/CONTRIBUTING.md) |
 | [Add a test for the reason in the websocket close handshake](https://github.com/web-platform-tests/wpt/issues/2253) 💬 1 | [web-platform-tests/wpt](https://github.com/web-platform-tests/wpt) | 6.4k | 🟢 beginner | 2026-12-19 | [📘 guide](https://github.com/web-platform-tests/wpt/blob/HEAD/CONTRIBUTING.md) |
@@ -22,6 +23,7 @@
 | [The "rules for updating the text track rendering" are not run when mode changes from hidden to showing](https://github.com/whatwg/html/issues/4486) 💬 4 | [whatwg/html](https://github.com/whatwg/html) | 9.5k | 🟢 beginner | 2026-12-10 | [📘 guide](https://github.com/whatwg/html/blob/HEAD/.github/CONTRIBUTING.md) |
 | [About the term "top-level-browsing-context"](https://github.com/whatwg/html/issues/2322) 💬 5 | [whatwg/html](https://github.com/whatwg/html) | 9.5k | 🟢 beginner | 2026-12-10 | [📘 guide](https://github.com/whatwg/html/blob/HEAD/.github/CONTRIBUTING.md) |
 | [cp2foss -s hangs if file can't be downloaded](https://github.com/fossology/fossology/issues/503) 💬 4 | [fossology/fossology](https://github.com/fossology/fossology) | 1.1k | 🟢 beginner | 2026-12-10 | 🔏 DCO · [📘 guide](https://github.com/fossology/fossology/blob/HEAD/CONTRIBUTING.md) |
+| [Display a knowledge card for "en:basmati-rices"](https://github.com/openfoodfacts/openfoodfacts-server/issues/1418) 💬 3 | [openfoodfacts/openfoodfacts-server](https://github.com/openfoodfacts/openfoodfacts-server) | 1.2k | 🟡 help wanted | 2026-12-09 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/openfoodfacts/openfoodfacts-server/blob/HEAD/CONTRIBUTING.md) |
 | [Really remove pictures when deleted by admins/moderators](https://github.com/openfoodfacts/openfoodfacts-server/issues/6240) 💬 6 | [openfoodfacts/openfoodfacts-server](https://github.com/openfoodfacts/openfoodfacts-server) | 1.2k | 🟢 beginner | 2026-12-05 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/openfoodfacts/openfoodfacts-server/blob/HEAD/CONTRIBUTING.md) |
 | [NEW DESIGN - The action menu should be on the left of the Open Food Facts logo when scrolling](https://github.com/openfoodfacts/openfoodfacts-server/issues/7497) 💬 8 | [openfoodfacts/openfoodfacts-server](https://github.com/openfoodfacts/openfoodfacts-server) | 1.2k | 🟢 beginner | 2026-12-05 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/openfoodfacts/openfoodfacts-server/blob/HEAD/CONTRIBUTING.md) |
 | [Anthropic HTTP agent reports exit 0 after SSE errors or premature EOF](https://github.com/nexu-io/html-video/issues/95) 💬 4 | [nexu-io/html-video](https://github.com/nexu-io/html-video) | 5.1k | 🟡 help wanted | 2026-11-27 | ✍️ CLA · [📘 guide](https://github.com/nexu-io/html-video/blob/HEAD/CONTRIBUTING.md) |
