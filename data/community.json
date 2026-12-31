@@ -1,7 +1,7 @@
 {
  "about": "People with commits on Radar's default branch, from the GitHub API. 'photo' lists accounts whose avatar is a photo of a person (checked by eye), so the home page crowd shows real faces; everyone appears in the full wall.",
  "source": "https://api.github.com/repos/TanbirRamim/open-source-radar/contributors",
- "checked": "2026-12-30",
+ "checked": "2026-12-31",
  "owner": "TanbirRamim",
  "repo": "https://github.com/TanbirRamim/open-source-radar",
  "photo": [
@@ -97,6 +97,11 @@
    "avatar": "https://avatars.githubusercontent.com/u/104742927?v=4"
   },
   {
+   "login": "xingyueweiwei",
+   "contributions": 8,
+   "avatar": "https://avatars.githubusercontent.com/u/329614481?v=4"
+  },
+  {
    "login": "2389400626lh-ops",
    "contributions": 7,
    "avatar": "https://avatars.githubusercontent.com/u/345308268?v=4"
@@ -115,11 +120,6 @@
    "login": "shiwng",
    "contributions": 7,
    "avatar": "https://avatars.githubusercontent.com/u/134282951?v=4"
-  },
-  {
-   "login": "xingyueweiwei",
-   "contributions": 7,
-   "avatar": "https://avatars.githubusercontent.com/u/329614481?v=4"
   },
   {
    "login": "badrisatyam1-ctrl",
@@ -175,6 +175,11 @@
    "login": "AmmarBasha2011",
    "contributions": 3,
    "avatar": "https://avatars.githubusercontent.com/u/195386351?v=4"
+  },
+  {
+   "login": "CoBrIX44",
+   "contributions": 3,
+   "avatar": "https://avatars.githubusercontent.com/u/247298049?v=4"
   },
   {
    "login": "divejikan-yuvarajah",
@@ -257,14 +262,14 @@
    "avatar": "https://avatars.githubusercontent.com/u/148778899?v=4"
   },
   {
+   "login": "CalibratedGhosts",
+   "contributions": 2,
+   "avatar": "https://avatars.githubusercontent.com/u/261813947?v=4"
+  },
+  {
    "login": "cc0006-coder",
    "contributions": 2,
    "avatar": "https://avatars.githubusercontent.com/u/318782208?v=4"
-  },
-  {
-   "login": "CoBrIX44",
-   "contributions": 2,
-   "avatar": "https://avatars.githubusercontent.com/u/247298049?v=4"
   },
   {
    "login": "cxi09l",
@@ -335,6 +340,11 @@
    "login": "md1qamar",
    "contributions": 2,
    "avatar": "https://avatars.githubusercontent.com/u/316844715?v=4"
+  },
+  {
+   "login": "Michelle632",
+   "contributions": 2,
+   "avatar": "https://avatars.githubusercontent.com/u/75800877?v=4"
   },
   {
    "login": "mohaaraa099",
@@ -630,6 +640,11 @@
    "login": "iyazici00",
    "contributions": 1,
    "avatar": "https://avatars.githubusercontent.com/u/114590000?v=4"
+  },
+  {
+   "login": "jamalstingray",
+   "contributions": 1,
+   "avatar": "https://avatars.githubusercontent.com/u/137515276?v=4"
   },
   {
    "login": "jdabid",
@@ -1069,29 +1084,71 @@
  ],
  "stats": {
   "source": "GitHub API, merged pull requests on TanbirRamim/open-source-radar; outside = author is not the owner or a bot",
-  "as_of": "2026-12-30",
-  "outside_contributors": 199,
-  "outside_merged_prs": 371,
+  "as_of": "2026-12-31",
+  "outside_contributors": 202,
+  "outside_merged_prs": 378,
   "median_merge_minutes": 56,
-  "p75_merge_hours": 3.4,
-  "p90_merge_hours": 15.7,
-  "share_merged_within_24h": 0.941,
+  "p75_merge_hours": 3.1,
+  "p90_merge_hours": 15.6,
+  "share_merged_within_24h": 0.942,
   "first_merge": "2026-09-15",
-  "last_merge": "2026-12-30",
+  "last_merge": "2026-12-31",
   "outside_merged_prs_per_month": {
    "2026-09": 6,
    "2026-10": 106,
    "2026-11": 57,
-   "2026-12": 202
+   "2026-12": 209
   },
   "new_outside_contributors_per_month": {
    "2026-09": 6,
    "2026-10": 76,
    "2026-11": 32,
-   "2026-12": 85
+   "2026-12": 88
   }
  },
  "recent_merged": [
+  {
+   "number": 1122,
+   "title": "Test rate_limited against GitHub's rate limit errors",
+   "login": "CoBrIX44",
+   "merged_at": "2026-12-31T06:38:13Z"
+  },
+  {
+   "number": 1121,
+   "title": "Add the /adopt/ page for stalled outside pull requests",
+   "login": "xingyueweiwei",
+   "merged_at": "2026-12-31T03:52:36Z"
+  },
+  {
+   "number": 1120,
+   "title": "Link contribution examples to beginner issues by kind",
+   "login": "Michelle632",
+   "merged_at": "2026-12-31T02:56:32Z"
+  },
+  {
+   "number": 1119,
+   "title": "Link the project directory to available Radar pages",
+   "login": "Michelle632",
+   "merged_at": "2026-12-31T02:00:52Z"
+  },
+  {
+   "number": 1118,
+   "title": "Link the session page and kit from the beginner hub",
+   "login": "jamalstingray",
+   "merged_at": "2026-12-31T01:00:32Z"
+  },
+  {
+   "number": 1117,
+   "title": "List bug reports that need a reproduction on the beginner hub",
+   "login": "CalibratedGhosts",
+   "merged_at": "2026-12-31T00:09:16Z"
+  },
+  {
+   "number": 1116,
+   "title": "Fix the yearly report render on CPython 3.12.3",
+   "login": "CalibratedGhosts",
+   "merged_at": "2026-12-31T00:04:11Z"
+  },
   {
    "number": 1109,
    "title": "feat(pipeline): add maintainer-wanted subcommand",
@@ -1289,79 +1346,9 @@
    "title": "For you: offer help wanted issues when a language has few beginner picks",
    "login": "mohaaraa099",
    "merged_at": "2026-12-26T10:50:57Z"
-  },
-  {
-   "number": 1045,
-   "title": "Translate the For you page into Spanish",
-   "login": "mohaaraa099",
-   "merged_at": "2026-12-26T09:49:30Z"
-  },
-  {
-   "number": 1042,
-   "title": "docs: add Your second PR here section to CONTRIBUTING.md",
-   "login": "kumarayush08740-rgb",
-   "merged_at": "2026-12-26T09:49:23Z"
-  },
-  {
-   "number": 1036,
-   "title": "Add shareable quick filters to For You picks",
-   "login": "jeremyjpj0916",
-   "merged_at": "2026-12-26T06:01:11Z"
-  },
-  {
-   "number": 1031,
-   "title": "Add contributor page username form",
-   "login": "72umesh",
-   "merged_at": "2026-12-25T19:39:27Z"
-  },
-  {
-   "number": 1024,
-   "title": "feat(site): remember For You lookups with opt-in",
-   "login": "Lazorisnotgood",
-   "merged_at": "2026-12-25T16:39:20Z"
-  },
-  {
-   "number": 1013,
-   "title": "feat: sort issues by most welcoming project",
-   "login": "AmmarBasha2011",
-   "merged_at": "2026-12-25T12:12:08Z"
-  },
-  {
-   "number": 1011,
-   "title": "feat(i18n): add welcomeness score strings to all locales (#999)",
-   "login": "Poda204",
-   "merged_at": "2026-12-23T11:27:11Z"
   }
  ],
  "good_first_issues": [
-  {
-   "number": 1115,
-   "title": "Guide chapter 1: link each non-code contribution to its filter",
-   "labels": [
-    "documentation"
-   ],
-   "claimed": false,
-   "created_at": "2026-12-30T23:01:01Z"
-  },
-  {
-   "number": 1114,
-   "title": "Link the session page and kit from /beginner/",
-   "labels": [
-    "website"
-   ],
-   "claimed": false,
-   "created_at": "2026-12-30T23:01:00Z"
-  },
-  {
-   "number": 1113,
-   "title": "Link each project's Radar page from the projects directory",
-   "labels": [
-    "pipeline",
-    "website"
-   ],
-   "claimed": false,
-   "created_at": "2026-12-30T23:00:58Z"
-  },
   {
    "number": 1081,
    "title": "Translate chapter 10 (reading a codebase) to Polish",
@@ -1370,15 +1357,6 @@
    ],
    "claimed": false,
    "created_at": "2026-12-28T17:30:27Z"
-  },
-  {
-   "number": 1080,
-   "title": "Translate chapter 7 (communication) to Hebrew",
-   "labels": [
-    "translation"
-   ],
-   "claimed": false,
-   "created_at": "2026-12-28T17:30:26Z"
   },
   {
    "number": 998,
@@ -1407,6 +1385,15 @@
    ],
    "claimed": false,
    "created_at": "2026-12-19T12:57:22Z"
+  },
+  {
+   "number": 1080,
+   "title": "Translate chapter 7 (communication) to Hebrew",
+   "labels": [
+    "translation"
+   ],
+   "claimed": true,
+   "created_at": "2026-12-28T17:30:26Z"
   },
   {
    "number": 1016,

@@ -1,10 +1,10 @@
 # Haskell issues
 
-**51** open issues (22 labeled for beginners) across **7** active Haskell projects.
+**49** open issues (21 labeled for beginners) across **6** active Haskell projects.
 
 [Haskell quickstart](../../languages/haskell.md) · [RSS feed](https://radar.tanbirramim.com/feeds/haskell.xml)
 
-> Updated automatically on **2026-12-30 23:51 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-31 14:04 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,8 +12,8 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [Moving BigBorderlessWindow and ModeChange windows between monitors causes rendering and display issues](https://github.com/LambdaHack/LambdaHack/issues/310) 💬 3 | [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) | 664 | 🟡 help wanted | 2026-12-31 |  |
 | [Stale contestation deadline after 'EventLogRotated' in hydra-tui](https://github.com/cardano-scaling/hydra/issues/2643) 💬 1 | [cardano-scaling/hydra](https://github.com/cardano-scaling/hydra) | 339 | 🟢 beginner | 2026-12-28 | [📘 guide](https://github.com/cardano-scaling/hydra/blob/HEAD/CONTRIBUTING.md) |
-| [Moving BigBorderlessWindow and ModeChange windows between monitors causes rendering and display issues](https://github.com/LambdaHack/LambdaHack/issues/310) 💬 2 | [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) | 664 | 🟡 help wanted | 2026-12-27 |  |
 | [Spike: a Lean 4 kernel checker written in Hydra, run in the Lean Kernel Arena from several hosts](https://github.com/CategoricalData/hydra/issues/1064) | [CategoricalData/hydra](https://github.com/CategoricalData/hydra) | 225 | 🟡 help wanted | 2026-12-26 | [📘 guide](https://github.com/CategoricalData/hydra/blob/HEAD/CONTRIBUTING.md) |
 | [Add a JSON Structure model and coder to hydra-ext](https://github.com/CategoricalData/hydra/issues/1033) | [CategoricalData/hydra](https://github.com/CategoricalData/hydra) | 225 | 🟢 beginner | 2026-12-25 | [📘 guide](https://github.com/CategoricalData/hydra/blob/HEAD/CONTRIBUTING.md) |
 | [a '~' in a 'deftemplate' body cuts off the rest](https://github.com/carp-lang/Carp/issues/1626) | [carp-lang/Carp](https://github.com/carp-lang/Carp) | 6.1k | 🟢 beginner | 2026-12-24 |  |
@@ -50,7 +50,6 @@
 | [Add tooltips](https://github.com/LambdaHack/LambdaHack/issues/43) 💬 5 | [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) | 664 | 🟡 help wanted | 2026-11-24 |  |
 | [Make equipment capacity a stat, not a hardwired constant](https://github.com/LambdaHack/LambdaHack/issues/218) 💬 1 | [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) | 664 | 🟡 help wanted | 2026-11-24 |  |
 | [In the actor skills menu, display the list of all active bonuses/maluses for each skill](https://github.com/LambdaHack/LambdaHack/issues/163) 💬 1 | [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) | 664 | 🟡 help wanted | 2026-11-24 |  |
-| [Resurrecting the MySQL backend](https://github.com/haskell-beam/beam/issues/822) 💬 6 | [haskell-beam/beam](https://github.com/haskell-beam/beam) | 641 | 🟡 help wanted | 2026-11-10 |  |
 | ['(all-but-last '())' aborts the compiler](https://github.com/carp-lang/Carp/issues/1605) | [carp-lang/Carp](https://github.com/carp-lang/Carp) | 6.1k | 🟢 beginner | 2026-10-21 |  |
 | [Encourage using mutual/forward declarations over interleaved mutual](https://github.com/agda/agda/issues/8018) 💬 2 | [agda/agda](https://github.com/agda/agda) | 3k | 🟡 help wanted | 2026-10-21 | [📘 guide](https://github.com/agda/agda/blob/HEAD/CONTRIBUTING.md) |
 | [New-pipeline: use Parlaylib allocator on Windows](https://github.com/AccelerateHS/accelerate/issues/576) 💬 3 | [AccelerateHS/accelerate](https://github.com/AccelerateHS/accelerate) | 1k | 🟡 help wanted | 2026-10-06 |  |
@@ -58,7 +57,6 @@
 | [No e2e coverage for sideload safety against bad input](https://github.com/cardano-scaling/hydra/issues/2665) | [cardano-scaling/hydra](https://github.com/cardano-scaling/hydra) | 339 | 🟢 beginner | 2026-09-07 | [📘 guide](https://github.com/cardano-scaling/hydra/blob/HEAD/CONTRIBUTING.md) |
 | [HTTP "wait for completion" handlers don't correlate events to requests](https://github.com/cardano-scaling/hydra/issues/2667) | [cardano-scaling/hydra](https://github.com/cardano-scaling/hydra) | 339 | 🟢 beginner | 2026-09-07 | [📘 guide](https://github.com/cardano-scaling/hydra/blob/HEAD/CONTRIBUTING.md) |
 | [Missing test - 'SeenSnapshot.signableBytes' JSON roundtrip](https://github.com/cardano-scaling/hydra/issues/2683) | [cardano-scaling/hydra](https://github.com/cardano-scaling/hydra) | 339 | 🟢 beginner | 2026-09-07 | [📘 guide](https://github.com/cardano-scaling/hydra/blob/HEAD/CONTRIBUTING.md) |
-| ['mkThreadId' silently returns 0 on parse failure](https://github.com/cardano-scaling/hydra/issues/2686) | [cardano-scaling/hydra](https://github.com/cardano-scaling/hydra) | 339 | 🟢 beginner | 2026-09-07 | [📘 guide](https://github.com/cardano-scaling/hydra/blob/HEAD/CONTRIBUTING.md) |
 | ['Authenticated' envelope drops the signature](https://github.com/cardano-scaling/hydra/issues/2687) | [cardano-scaling/hydra](https://github.com/cardano-scaling/hydra) | 339 | 🟢 beginner | 2026-09-07 | [📘 guide](https://github.com/cardano-scaling/hydra/blob/HEAD/CONTRIBUTING.md) |
 | ['DecrementObservation.distributedUTxO' pairs spent TxIns with new outputs](https://github.com/cardano-scaling/hydra/issues/2704) | [cardano-scaling/hydra](https://github.com/cardano-scaling/hydra) | 339 | 🟢 beginner | 2026-09-07 | [📘 guide](https://github.com/cardano-scaling/hydra/blob/HEAD/CONTRIBUTING.md) |
 | [Use github actions' cron to build additional libraries?](https://github.com/agda/agda/issues/4328) 💬 5 | [agda/agda](https://github.com/agda/agda) | 3k | 🟡 help wanted | 2026-09-02 | [📘 guide](https://github.com/agda/agda/blob/HEAD/CONTRIBUTING.md) |
