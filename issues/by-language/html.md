@@ -1,10 +1,10 @@
 # HTML issues
 
-**87** open issues (43 labeled for beginners) across **23** active HTML projects.
+**83** open issues (39 labeled for beginners) across **23** active HTML projects.
 
 [HTML quickstart](../../languages/html-css.md) · [RSS feed](https://radar.tanbirramim.com/feeds/html.xml)
 
-> Updated automatically on **2026-12-31 14:04 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-31 23:35 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,10 +12,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [fix: index.html #top section is not focusable for the skip link](https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2183) 💬 3 | [S3DFX-CYBER/FindMyGSoC](https://github.com/S3DFX-CYBER/FindMyGSoC) | 205 | 🟢 beginner | 2026-12-31 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/S3DFX-CYBER/FindMyGSoC/blob/HEAD/CONTRIBUTING.md) |
 | [\[Initiative\]: Cloud Native Observability Personas](https://github.com/cncf/toc/issues/2037) 💬 30 | [cncf/toc](https://github.com/cncf/toc) | 1.9k | 🟡 help wanted | 2026-12-30 | [📘 guide](https://github.com/cncf/toc/blob/HEAD/CONTRIBUTING.md) |
-| [refactor: share the service-worker test harness between cache.test.js and sw.test.js](https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2204) 💬 1 | [S3DFX-CYBER/FindMyGSoC](https://github.com/S3DFX-CYBER/FindMyGSoC) | 205 | 🟢 beginner | 2026-12-30 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/S3DFX-CYBER/FindMyGSoC/blob/HEAD/CONTRIBUTING.md) |
-| [feat: validate that data/ org keys exist in the organisation dataset](https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2203) 💬 1 | [S3DFX-CYBER/FindMyGSoC](https://github.com/S3DFX-CYBER/FindMyGSoC) | 205 | 🟢 beginner | 2026-12-30 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/S3DFX-CYBER/FindMyGSoC/blob/HEAD/CONTRIBUTING.md) |
 | [chore: add SWoC27 to the programme label list and issue templates](https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2202) 💬 1 | [S3DFX-CYBER/FindMyGSoC](https://github.com/S3DFX-CYBER/FindMyGSoC) | 205 | 🟢 beginner | 2026-12-30 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/S3DFX-CYBER/FindMyGSoC/blob/HEAD/CONTRIBUTING.md) |
 | [chore: src/js/tailwind-config.js has drifted from the inline config in index.html](https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2201) 💬 1 | [S3DFX-CYBER/FindMyGSoC](https://github.com/S3DFX-CYBER/FindMyGSoC) | 205 | 🟢 beginner | 2026-12-30 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/S3DFX-CYBER/FindMyGSoC/blob/HEAD/CONTRIBUTING.md) |
 | [test: add input-validation tests for api/github.js](https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2196) 💬 1 | [S3DFX-CYBER/FindMyGSoC](https://github.com/S3DFX-CYBER/FindMyGSoC) | 205 | 🟢 beginner | 2026-12-30 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/S3DFX-CYBER/FindMyGSoC/blob/HEAD/CONTRIBUTING.md) |
@@ -36,7 +33,6 @@
 | [docs: README project structure omits 404.html](https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2182) 💬 1 | [S3DFX-CYBER/FindMyGSoC](https://github.com/S3DFX-CYBER/FindMyGSoC) | 205 | 🟢 beginner | 2026-12-30 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/S3DFX-CYBER/FindMyGSoC/blob/HEAD/CONTRIBUTING.md) |
 | [chore: package.json has no engines field for the Node version](https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2180) 💬 1 | [S3DFX-CYBER/FindMyGSoC](https://github.com/S3DFX-CYBER/FindMyGSoC) | 205 | 🟢 beginner | 2026-12-30 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/S3DFX-CYBER/FindMyGSoC/blob/HEAD/CONTRIBUTING.md) |
 | [fix: privacy.html storage table omits gaf_ghc and the gaf_s session key](https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2179) 💬 1 | [S3DFX-CYBER/FindMyGSoC](https://github.com/S3DFX-CYBER/FindMyGSoC) | 205 | 🟢 beginner | 2026-12-30 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/S3DFX-CYBER/FindMyGSoC/blob/HEAD/CONTRIBUTING.md) |
-| [fix: index.html and landing.html have no &lt;main&gt; landmark](https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2177) 💬 1 | [S3DFX-CYBER/FindMyGSoC](https://github.com/S3DFX-CYBER/FindMyGSoC) | 205 | 🟢 beginner | 2026-12-30 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/S3DFX-CYBER/FindMyGSoC/blob/HEAD/CONTRIBUTING.md) |
 | [Test readyState in synthetic documents.](https://github.com/web-platform-tests/wpt/issues/1510) 💬 4 | [web-platform-tests/wpt](https://github.com/web-platform-tests/wpt) | 6.4k | 🟢 beginner | 2026-12-27 | [📘 guide](https://github.com/web-platform-tests/wpt/blob/HEAD/CONTRIBUTING.md) |
 | [Native speaker review wanted: Japanese translations](https://github.com/mohitagw15856/pm-claude-skills/issues/536) | [mohitagw15856/pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills) | 1.8k | 🟡 help wanted | 2026-12-26 | [📘 guide](https://github.com/mohitagw15856/pm-claude-skills/blob/HEAD/CONTRIBUTING.md) |
 | [\[Initiative\]: Scale and performance testing guidance](https://github.com/cncf/toc/issues/2233) 💬 18 | [cncf/toc](https://github.com/cncf/toc) | 1.9k | 🟡 help wanted | 2026-12-25 | [📘 guide](https://github.com/cncf/toc/blob/HEAD/CONTRIBUTING.md) |
